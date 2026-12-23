@@ -141,6 +141,23 @@
     font-size: clamp(1.5rem, 2.6vw, 1.875rem); line-height: 1.25; color: var(--amber);
   }
 
+  /* Episodes */
+  .episodes h2 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 2.5rem; line-height: 1.1; }
+  .episodes-intro { max-width: var(--measure); margin: .75rem 0 2.5rem; color: var(--muted); }
+  .episode { display: flex; flex-wrap: wrap; gap: 2.5rem; align-items: flex-start; }
+  .episode + .episode { margin-top: 3rem; padding-top: 3rem; border-top: var(--rule); }
+  .episode-still { flex: 1 1 18rem; max-width: 26rem; display: block; }
+  .episode-still img { display: block; width: 100%; height: auto; border-radius: 2px; box-shadow: 0 0 0 1px rgba(243,234,219,.08); }
+  .episode-text { flex: 1 1 20rem; min-width: 0; }
+  .episode-text .tag { margin: 0; font-size: .875rem; color: var(--signal); }
+  .episode-text h3 { margin: .25rem 0 0; font-family: var(--serif); font-weight: 600; font-size: 2rem; line-height: 1.15; }
+  .episode-text .dek { margin: .75rem 0 0; }
+  .outline { margin: 1.25rem 0 0; padding: 0; list-style: none; border-top: var(--rule); }
+  .outline li { border-bottom: var(--rule); }
+  .outline a { display: block; padding: .75rem 0; color: var(--muted); text-decoration: none; }
+  .outline strong { display: block; color: var(--ivory); font-weight: 600; }
+  .outline a:hover strong { color: var(--amber-hi); }
+
   /* Persian */
   .persian-label { margin: 0 0 1.5rem; color: var(--muted); font-size: .9375rem; }
   .fa-grid { display: flex; flex-wrap: wrap; gap: 3rem; align-items: center; }
@@ -192,6 +209,7 @@
   <nav class="sidenav" aria-label="Sections">
     <p>Explore</p>
     <a href="#book" aria-current="page">The Book</a>
+    <a href="#episodes">Episodes</a>
     <!-- ENABLE WHEN THE FIRST ESSAY IS PUBLISHED:
     <a href="essays/">Essays</a>
     -->
@@ -241,6 +259,30 @@
       <p>The three disagree, correct one another, and change their minds on the page. Each question is followed until evidence and argument reach a wall.</p>
       <p>And while the book was being written, AI agents began behaving in ways their designers had not intended, and the conversation turned to what should be built next.</p>
       <p class="undecided">At the center is a question the book does not decide: if a machine can reason and speak at our level or beyond, is there anyone there?</p>
+    </section>
+
+    <section id="episodes" class="episodes" aria-labelledby="episodes-title">
+      <h2 id="episodes-title">Episodes</h2>
+      <p class="episodes-intro">Each episode starts with a question put to the machines. Watch the video, then read the field notes for the background and the math.</p>
+
+      <!-- TO ADD AN EPISODE: copy this whole <article> block, then change the number, text, image, video link and PDF name -->
+      <article class="episode" id="episode-1">
+        <a class="episode-still" href="https://www.youtube.com/watch?v=cWAEBeaCUXs" data-goatcounter-click="episode-1-image" data-goatcounter-title="Episode 1 video (image)"><img src="episode-01.jpg" width="1032" height="760" loading="lazy" alt="Watch Episode 1: a water park bucket filling under a stream, then tipping and spilling."></a>
+        <div class="episode-text">
+          <p class="tag">Episode 1 · December 2026</p>
+          <h3>When will the bucket tip again?</h3>
+          <p class="dek">At a water park in Cancún, Ali photographed a tipping bucket and asked AI to write its dynamic equations. How far can one photo take us?</p>
+          <div class="hero-actions">
+            <a class="btn" href="https://www.youtube.com/watch?v=cWAEBeaCUXs" data-goatcounter-click="episode-1-video" data-goatcounter-title="Episode 1 video"><svg class="yt-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>Watch the video</a>
+            <a class="btn btn--ghost" href="episode-01-tipping-bucket.pdf" data-goatcounter-click="episode-1-pdf" data-goatcounter-title="Episode 1 field notes PDF">Read the field notes (PDF)</a>
+          </div>
+          <ol class="outline" aria-label="Field notes outline">
+            <li><a href="episode-01-tipping-bucket.pdf#page=1"><strong>The experiment</strong>One photo, one question, and the measured time between tips</a></li>
+            <li><a href="episode-01-tipping-bucket.pdf#page=2"><strong>The model</strong>Why the bucket tips: water volume, turning moment and stability</a></li>
+            <li><a href="episode-01-tipping-bucket.pdf#page=3"><strong>The evidence</strong>Two splashes compared frame by frame, and what faster flow would do</a></li>
+          </ol>
+        </div>
+      </article>
     </section>
 
     <section id="fa" lang="fa">
